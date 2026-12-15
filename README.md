@@ -27,12 +27,12 @@ Front-End Developer working with — HTML, CSS, JavaScript, React and Cloud.
     <p>I am a <strong>Front-End Developer</strong> with a passion for the internet, and web developement.</p>
     <h3>My primary interests include:</h3>
     <ul>
-      <li>Front-End Development (HTML, CSS, JavaScript, React)</li
+      <li>Front-End Development (HTML, CSS, JavaScript, React)</li>
       <li>Cloud Computing (AWS, Microsoft Azure)</li>
       <li>Health and Fitness</li>
       <li>Video Games</li>
     </ul>
-    <p>I enjoy working on websites, and am dedicated to solving problems when they arise.</p>
+    <p>I enjoy working on websites, discovering how they work, and am dedicated to solving problems when they arise.</p>
     </td>
     <td width="35%" align="center">
       <!-- Replace with your profile picture URL (e.g. from LinkedIn) -->
@@ -75,7 +75,7 @@ Front-End Developer working with — HTML, CSS, JavaScript, React and Cloud.
       <td>Changing to the demands of others to make a smooth and easy trasition.</td>
     </tr>
     <tr>
-      <td><strong>Problem Sovling</strong></td>
+      <td><strong>Problem Solving</strong></td>
       <td>Looking at a problem and segmenting a project into separate part to discover the problem, and create a solution.</td>
     </tr>
     <tr>
@@ -91,7 +91,7 @@ Front-End Developer working with — HTML, CSS, JavaScript, React and Cloud.
     <td width="50%">
       <h3>Architect Portfolio Tailwind</h3>
       <p>
-      A portfolio designed with tailwind following a design from ITOnlinelearning
+      A portfolio designed with tailwind following a design from ITonlinelearning
       </p>
       <b>Stack:</b> HTML · Tailwind CSS
       <br/>
