@@ -95,7 +95,7 @@ Front-End Developer working with — HTML, CSS, JavaScript, React and Cloud.
       </p>
       <b>Stack:</b> HTML · Tailwind CSS
       <br/>
-      <a href="architect-portfolio-tailwind-ky151rj9c-mstafford93.vercel.app">Live Demo →</a>
+      <a href="https://architect-portfolio-tailwind-kappa.vercel.app/">Live Demo →</a>
     </td>
     <td width="50%">
       <h3>ITOL Vault</h3>
@@ -104,7 +104,7 @@ Front-End Developer working with — HTML, CSS, JavaScript, React and Cloud.
       </p>
       <b>Stack:</b> HTML · CSS · JavaScript
       <br/>
-      <a href="itol-vault-project-jq8i40mel-mstafford93.vercel.app">Live Demo →</a>
+      <a href="https://itol-vault-project.vercel.app/">Live Demo →</a>
     </td>
   </tr>
   <tr>
@@ -115,7 +115,7 @@ Front-End Developer working with — HTML, CSS, JavaScript, React and Cloud.
       </p>
       <b>Stack:</b> React Vite . CSS
       <br/>
-      <a href="investment-calc-vite-v1dgku1zh-mstafford93.vercel.app">Live Demo →</a>
+      <a href="https://investment-calc-vite.vercel.app/">Live Demo →</a>
     </td>
     <td>
       <h3>Task Manager</h3>
